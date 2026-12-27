@@ -25,8 +25,9 @@ I build small tools around AI agents and run open-data research across public ar
 
 [**HQ**](https://gethqapp.com) ([`mrcharlesiv/hermes-hq-app`](https://github.com/mrcharlesiv/hermes-hq-app)) is a free, independent native app by Charles McDowell (`@mrcharlesiv` / [`@HQforAgents`](https://x.com/HQforAgents)) for running Hermes Agent or OpenClaw on iPhone, iPad, Mac and Windows. It is not affiliated with or endorsed by Nous Research, Hermes Agent or OpenClaw.
 
-I help moderate the [HQ Discord](https://discord.gg/KP9cDXD6ET) (`121` members, Dec 2026) and contribute occasional fixes upstream. Five contributions have landed on `main` via Charles's sync PRs:
+I help moderate the [HQ Discord](https://discord.gg/KP9cDXD6ET) (`121` members, Dec 2026) and contribute occasional fixes upstream. Six contributions have landed on `main` via Charles's sync PRs (plus [`hermes-hq-plugins#95`](https://github.com/mrcharlesiv/hermes-hq-plugins/pull/95) merged directly):
 
+- Shopping & card-vault settings loop fix on iPhone/iPad ([#1534](https://github.com/mrcharlesiv/hermes-hq-app/pull/1534), from #1527)
 - Inbox page & optional bottom tab on iPhone/iPad ([#1431](https://github.com/mrcharlesiv/hermes-hq-app/pull/1431), from #1326)
 - Inbox theme matching on iPhone/iPad ([#1531](https://github.com/mrcharlesiv/hermes-hq-app/pull/1531), from #1513)
 - Single-turn push-backed Lock Screen Live Activity card ([#1521](https://github.com/mrcharlesiv/hermes-hq-app/pull/1521), from #1512)
