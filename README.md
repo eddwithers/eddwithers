@@ -1,36 +1,46 @@
 # Edd Withers
 
-I point an AI research agent at public telescope data and open maths problems, then make it prove what it finds.
+I build small tools around AI agents and run open-data research across public archives — then make the scripts, data and caveats public so anyone can check the work.
 
 ## VeritasX
 
-[**VeritasX**](https://github.com/eddwithers/VeritasX) is my research system, a fork of [elder-plinius/V3R1T4S](https://github.com/elder-plinius/V3R1T4S). Theon, my AI research agent, runs the hunts. Nothing leaves without a cross-model skeptic panel, a reproducible search log and a privacy/security gate.
+[**VeritasX**](https://github.com/eddwithers/VeritasX) is my independent research system (originally forked from [elder-plinius/V3R1T4S](https://github.com/elder-plinius/V3R1T4S)). Theon, my AI research agent, runs the hunts; releases ship with reproducible code, verification logs and automated AI audits (not human peer review).
 
-The data is all public: CHIME (Canada's radio telescope), TESS and Gaia (spacecraft), and the Global Meteor Network (volunteer cameras on three continents).
+**Six open-data releases on Zenodo:**
 
-**Four discovery claims in 24 hours, 10–11 Dec 2026:**
+- **CLIWOC 2.1: Ocean Drift & Greenwich** — 287,116 historical ship-log rows (1662–1855), stripping cumulative dead-reckoning drift and tracking convergence on Greenwich. Confound check & atlas, not a discovery of ocean currents. [DOI 10.5281/zenodo.25617228](https://doi.org/10.5281/zenodo.25617228)
+- **North Downs Barrow Audit** — 2 m LiDAR false-crest self-falsification on 35 southern English long/oval barrows and Ancient Woodland survival analysis across 58 scheduled NHLE barrows (scheduling bias caveat applies; Coldrum 1013069 omitted in v1.0). [DOI 10.5281/zenodo.25617234](https://doi.org/10.5281/zenodo.25617234)
+- **Arden of Faversham (Q1, 1592)** — adversarial stylometry audit across 38 CC0 plays; zero authorship claim. [DOI 10.5281/zenodo.25400540](https://doi.org/10.5281/zenodo.25400540)
+- **Scotland Yard MEPO 6 tattoos** — Victorian prison register record-linking and network check. [DOI 10.5281/zenodo.25307903](https://doi.org/10.5281/zenodo.25307903)
+- **Getty Knoedler × NGA & Met** — archival provenance ledger cross-check; zero wrongdoing claimed. [DOI 10.5281/zenodo.25307899](https://doi.org/10.5281/zenodo.25307899)
+- **Dano 1 (J0120.5+6323)** — candidate Gaia DR4 star cluster (pending radial velocities; submitted to RNAAS). [DOI 10.5281/zenodo.25291091](https://doi.org/10.5281/zenodo.25291091)
 
-- **A hidden repeating fast radio burst.** Two CHIME catalogue bursts, 565 days apart, 24 arcseconds apart on the sky, from roughly 10 billion light-years away. [#1426](https://github.com/elder-plinius/V3R1T4S/pull/1426) · open
-- **A new triple star.** TIC 279323859: 744 TESS eclipses timed one by one, and the drift in their timing gives away a third star on a 2,687-day, highly eccentric orbit. [#1428](https://github.com/elder-plinius/V3R1T4S/pull/1428) · open
-- **A new record on Erdős problem #1023.** A union-free family of 284 sets on 10 items, 8 above the best published bound ([OEIS A347025](https://oeis.org/A347025)). [#1436](https://github.com/elder-plinius/V3R1T4S/pull/1436) · open
-- **An unlisted southern meteor shower.** A recurring Oct–Nov south-polar shower in Global Meteor Network data. [#1416](https://github.com/elder-plinius/V3R1T4S/pull/1416) · closed. The maintainer reproduced the cluster, then applied a rule I'd missed: every meteor counted needs stations in two countries. A full re-scan found 228 members across 2022–2026, and none qualify, because the cameras under that patch of sky are single-country. Fair call.
+**Other public results & open submissions:**
 
-**Already on the record:**
-
-- **CRUS primes, base 891:** accepted into the live CRUS table.
+- **CRUS primes, base 891:** 7,218 primes accepted into the live CRUS table.
 - **Cube puzzle a(7) ≤ 97:** credited on [OEIS A399138](https://oeis.org/A399138), independently checked by the puzzle's own research lab.
-- **K8 windmill:** a reproducible computational exclusion of harmonious labellings. [#1277](https://github.com/elder-plinius/V3R1T4S/pull/1277) · open
+- **Open PRs on V3R1T4S (submitted, awaiting review):** [#1506](https://github.com/elder-plinius/V3R1T4S/pull/1506) (Erdős #1023, `a(8) ≤ 87`), [#1436](https://github.com/elder-plinius/V3R1T4S/pull/1436) (Erdős #1023, `a(10) ≥ 284`), [#1428](https://github.com/elder-plinius/V3R1T4S/pull/1428) (TIC 279323859), [#1426](https://github.com/elder-plinius/V3R1T4S/pull/1426) (CHIME FRB pair), [#1277](https://github.com/elder-plinius/V3R1T4S/pull/1277) (K8 windmill).
 
-Open means submitted, not accepted. Review so far is AI panels plus the maintainer, not journal peer review.
+## Hermes HQ (contributor & mod)
+
+[**HQ**](https://gethqapp.com) ([`mrcharlesiv/hermes-hq-app`](https://github.com/mrcharlesiv/hermes-hq-app)) is a free, independent native app by Charles McDowell (`@mrcharlesiv` / [`@HQforAgents`](https://x.com/HQforAgents)) for running Hermes Agent or OpenClaw on iPhone, iPad, Mac and Windows. It is not affiliated with or endorsed by Nous Research, Hermes Agent or OpenClaw.
+
+I help moderate the [HQ Discord](https://discord.gg/KP9cDXD6ET) (`121` members, Dec 2026) and contribute occasional fixes upstream. Five contributions have landed on `main` via Charles's sync PRs:
+
+- Inbox page & optional bottom tab on iPhone/iPad ([#1431](https://github.com/mrcharlesiv/hermes-hq-app/pull/1431), from #1326)
+- Inbox theme matching on iPhone/iPad ([#1531](https://github.com/mrcharlesiv/hermes-hq-app/pull/1531), from #1513)
+- Single-turn push-backed Lock Screen Live Activity card ([#1521](https://github.com/mrcharlesiv/hermes-hq-app/pull/1521), from #1512)
+- Tailscale CIDR ATS support on iPhone/iPad ([#1423](https://github.com/mrcharlesiv/hermes-hq-app/pull/1423), from #1283)
+- Cross-device dismissed teammate wait sync ([#1422](https://github.com/mrcharlesiv/hermes-hq-app/pull/1422), from #1289)
 
 ## Hermes tools
 
 Built around [Hermes Agent](https://github.com/NousResearch/hermes-agent) from Nous Research.
 
-- **[inbox-sentinel](https://github.com/eddwithers/inbox-sentinel)** — email that only interrupts you when it matters. Local noise filter, a model importance gate, optional reply drafts. Gmail or IMAP.
-- **[hermes-security-watchdog](https://github.com/eddwithers/hermes-security-watchdog)** — checks your setup every night and stays silent unless something's wrong. macOS posture, secrets, HIBP, SSL, SSH, supply chain, drift.
-- **[learnhermes](https://github.com/eddwithers/learnhermes)** — teaches you Hermes while you use it. Beta.
+- **[hermes-security-watchdog](https://github.com/eddwithers/hermes-security-watchdog)** — active; checks your setup every night and stays silent unless something's wrong. macOS posture, secrets, HIBP, SSL, SSH, supply chain, drift.
+- **[inbox-sentinel](https://github.com/eddwithers/inbox-sentinel)** — archived (Dec 2026); email notification plugin previously published in the Nous plugin catalog.
+- **[learnhermes](https://github.com/eddwithers/learnhermes)** — archived (Dec 2026); retired beta.
 
 ## Elsewhere
 
-[eddwithers.com](https://www.eddwithers.com) for writing (there's a 1994 mode) · [@eddwithers](https://x.com/eddwithers) on X · Canterbury, UK
+[eddwithers.com](https://www.eddwithers.com) for writing and results (there's a 1994 mode) · [@eddwithers](https://x.com/eddwithers) on X · [ORCID 0009-0003-1069-2928](https://orcid.org/0009-0003-1069-2928) · Canterbury, UK
