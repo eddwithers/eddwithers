@@ -25,8 +25,10 @@ I build small tools around AI agents and run open-data research across public ar
 
 [**HQ**](https://gethqapp.com) ([`mrcharlesiv/hermes-hq-app`](https://github.com/mrcharlesiv/hermes-hq-app)) is a free, independent native app by Charles McDowell (`@mrcharlesiv` / [`@HQforAgents`](https://x.com/HQforAgents)) for running Hermes Agent or OpenClaw on iPhone, iPad, Mac and Windows. It is not affiliated with or endorsed by Nous Research, Hermes Agent or OpenClaw.
 
-I help moderate the [HQ Discord](https://discord.gg/KP9cDXD6ET) (`121` members, Dec 2026) and contribute occasional fixes upstream. Six contributions have landed on `main` via Charles's sync PRs (plus [`hermes-hq-plugins#95`](https://github.com/mrcharlesiv/hermes-hq-plugins/pull/95) merged directly):
+I help moderate the [HQ Discord](https://discord.gg/KP9cDXD6ET) (`121` members, Dec 2026) and contribute occasional fixes upstream. Eight contributions have landed on `main` via Charles's sync PRs (plus [`hermes-hq-plugins#95`](https://github.com/mrcharlesiv/hermes-hq-plugins/pull/95) merged directly):
 
+- Hardware keyboard Spacebar Push-to-Talk on iPhone/iPad ([#1549](https://github.com/mrcharlesiv/hermes-hq-app/pull/1549), from #1537)
+- Up to three concentric usage rings on iPhone/iPad badge ([#1550](https://github.com/mrcharlesiv/hermes-hq-app/pull/1550), from #1546)
 - Shopping & card-vault settings loop fix on iPhone/iPad ([#1534](https://github.com/mrcharlesiv/hermes-hq-app/pull/1534), from #1527)
 - Inbox page & optional bottom tab on iPhone/iPad ([#1431](https://github.com/mrcharlesiv/hermes-hq-app/pull/1431), from #1326)
 - Inbox theme matching on iPhone/iPad ([#1531](https://github.com/mrcharlesiv/hermes-hq-app/pull/1531), from #1513)
